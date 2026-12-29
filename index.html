@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PXL Parallax — Possessed Plugins 001 · Pixel Records</title>
+  <meta name="description" content="Hear one mono loop open into stereo, centre the bass with Mono Maker and move around your headphones. Download PXL Parallax for Apple Silicon Macs.">
+  <link rel="canonical" href="https://tomislavrupic.github.io/PXL-Parallax/">
+  <meta property="og:url" content="https://tomislavrupic.github.io/PXL-Parallax/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PXL Parallax · Possessed Plugins 001">
+  <meta property="og:description" content="Play the stereo field. Hear Parallax on headphones, then try it on your own track. AU, VST3 and standalone for Mac.">
+  <meta property="og:image" content="https://tomislavrupic.github.io/PXL-Parallax/media/cover.jpg">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="PXL Parallax with a red sun between two blue arcs of sound">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#060609">
+  <link rel="icon" href="media/icon.png">
+  <link rel="preload" href="media/Display.ttf" as="font" type="font/ttf" crossorigin>
+  <script>try{if(localStorage.parallaxTheme==='light')document.documentElement.dataset.theme='light'}catch{}</script>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="player.js"></script>
+</head>
+<body id="top">
+<svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="brand" viewBox="0 0 54 24"><path fill="currentColor" stroke="none" d="M0 24 11 0h11L11 24zm16 0L27 0h11L27 24zm16 0L43 0h11L43 24z"/></symbol>
+  <symbol id="start" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 3.6a1 1 0 0 1 1.53-.85l14 8.4a1 1 0 0 1 0 1.7l-14 8.4A1 1 0 0 1 5 20.4Z"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="5" stroke-linecap="butt" d="M7.5 3v18m9-18v18"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+  <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10Z"/></symbol>
+  <symbol id="headphones" viewBox="0 0 24 24"><path d="M3 16v-4a9 9 0 0 1 18 0v4M3 13h4v8H5a2 2 0 0 1-2-2zm18 0h-4v8h2a2 2 0 0 0 2-2z"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+  <symbol id="loop" viewBox="0 0 24 24"><path d="M2 12a6 6 0 0 1 6-6h11l-3-3m3 3-3 3m6 3a6 6 0 0 1-6 6H5l3 3m-3-3 3-3"/></symbol>
+</svg>
+<header class="wrap">
+  <a class="brand" href="#top" aria-label="Pixel Records, back to top"><svg aria-hidden="true"><use href="#brand"/></svg>PIXEL RECORDS</a>
+  <nav aria-label="Main"><a href="#compare">Compare</a><a href="#install">Install</a>
+   <a class="gh" href="https://github.com/tomislavrupic/PXL-Parallax">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
+   <button id="theme" type="button" aria-label="Toggle light mode"><svg aria-hidden="true"><use class="dark-only" href="#sun"/><use class="light-only" href="#moon"/></svg></button>
+  </nav>
+</header>
+<main>
+  <section class="hero" aria-labelledby="title">
+    <div class="wrap stage">
+      <div class="intro">
+        <p class="kicker"><span class="series-mark" aria-hidden="true">✷</span> Possessed Plugins <span class="edition">001</span></p>
+        <h1 id="title"><span class="sr">PXL </span>PARALLAX</h1>
+        <p class="lead">Turn mono into stereo. Keep the bass centred. Move sound around your head.</p>
+        <div class="actions">
+          <a class="button primary" id="download" href="https://github.com/tomislavrupic/PXL-Parallax/releases/download/v0.3.0/PXL-Parallax-0.3.0-Apple-Silicon.dmg"><svg aria-hidden="true"><use href="#down"/></svg>Download for Mac</a>
+          <button type="button" class="button play" id="play" aria-controls="demo"><svg aria-hidden="true"><use href="#start"/></svg><span>Play demo</span></button>
+        </div>
+        <p class="spec">Apple Silicon <b>·</b> macOS 12+ <b>·</b> AU / VST3 / Standalone</p>
+      </div>
+      <div class="screen" id="watch">
+        <div class="film">
+          <video id="demo" playsinline controls width="944" height="1260" preload="none" poster="media/parallax.png" aria-label="PXL Parallax 0.3.0 processing Mirror Patch" aria-describedby="steps">
+            <source src="media/Parallax-0.3.0.mp4" type="video/mp4">
+            <a href="media/Parallax-0.3.0.mp4">Open demo in a video player</a>
+          </video>
+          <button id="full" aria-label="Full screen video" title="Full screen"><svg aria-hidden="true"><use href="#expand"/></svg></button>
+        </div>
+      </div>
+      <div class="transport">
+        <div class="transport-top"><span class="micro track"><svg aria-hidden="true"><use href="#headphones"/></svg>Mirror Patch <b>/</b> 127 BPM</span><span class="micro"><time id="elapsed">0:00</time> <b>/</b> 0:23</span></div>
+        <div class="scrub">
+          <span class="wave"></span><span class="wave lit"></span><span class="needle"></span>
+          <input id="seek" type="range" min="0" max="22.667" step="0.01" value="0" aria-label="Demo position in seconds">
+        </div>
+        <div class="chapters" role="group" aria-label="Play from chapter">
+          <button data-cue="0" aria-current="true"><i>01</i>Mono</button>
+          <button data-cue="1.9"><i>02</i>Stereo</button>
+          <button data-cue="7.567"><i>03</i>Mono Maker</button>
+          <button data-cue="13.233"><i>04</i>Binaural</button>
+        </div>
+        <p id="steps" class="caption">Put on headphones. The demo starts with a single mono signal.</p>
+        <p id="filmError" role="status" hidden>Playback unavailable. <a href="media/Parallax-0.3.0.mp4">Open the MP4 directly ↗</a></p>
+        <noscript><p>Use the video controls to hear the demo. Enable JavaScript for chapter jumps and instant comparisons.</p></noscript>
+      </div>
+    </div>
+  </section>
+  <section id="compare" class="wrap split" aria-labelledby="compareTitle">
+    <div>
+      <p class="kicker"><svg aria-hidden="true"><use href="#loop"/></svg> Listening room <b>/</b> 04 bars</p>
+      <h2 id="compareTitle">Same loop.<br>Four perspectives.</h2>
+      <p class="explain">Switch between four renders of the same take without missing a beat. The scope traces the left and right channels as you listen.</p>
+      <div class="compareControls">
+        <button id="loopPlay" type="button" class="round" aria-label="Play loop"><svg aria-hidden="true"><use href="#start"/></svg></button>
+        <div class="takes" role="group" aria-label="Pick a render to play">
+          <button data-take="mono" aria-pressed="true">Mono</button>
+          <button data-take="wide" aria-pressed="false">Stereo</button>
+          <button data-take="maker" aria-pressed="false">Mono Maker</button>
+          <button data-take="orbit" aria-pressed="false">Binaural</button>
+        </div>
+      </div>
+      <p class="caption" id="listenNote" role="status">Identical left and right channels draw a vertical line.</p>
+      <div id="audioFallback" hidden><a href="media/mono.wav">Mono WAV</a> · <a href="media/wide.wav">Stereo WAV</a> · <a href="media/maker.wav">Mono Maker WAV</a> · <a href="media/orbit.wav">Binaural WAV</a></div>
+    </div>
+    <div class="scope">
+      <canvas id="scope" width="1040" height="740" role="img" aria-label="Stereo scope plotting the channel difference horizontally and the sum vertically"></canvas>
+      <div class="scopeMeta micro"><span>Mid / Side</span><span id="scopeStatus">Preview</span></div>
+    </div>
+  </section>
+  <section id="install" class="wrap split" aria-labelledby="installTitle">
+    <div>
+     <p class="kicker"><svg aria-hidden="true"><use href="#brand"/></svg>Pixel Records <b>/</b> v0.3.0</p>
+     <h2 id="installTitle">PXL Parallax</h2>
+     <p class="explain">For Apple Silicon Macs running macOS 12 or later. One signed, Apple-notarized disk image includes the standalone app, Audio Unit and VST3.</p>
+     <a class="button primary" href="https://github.com/tomislavrupic/PXL-Parallax/releases/download/v0.3.0/PXL-Parallax-0.3.0-Apple-Silicon.dmg"><svg aria-hidden="true"><use href="#down"/></svg>Download for Mac</a>
+     <p class="spec">40.4 MB <b>·</b> <a href="SHA256SUMS.txt">SHA-256</a> <b>·</b> <a href="https://github.com/tomislavrupic/PXL-Parallax/releases/tag/v0.3.0">Release notes ↗</a></p>
+    </div>
+    <div class="how">
+      <details open><summary>Try it without a DAW</summary><p>Open the DMG and drag <strong>PXL Parallax.app</strong> into Applications. Open your copy, drop in an audio file and press Play. Select Mono In, then raise Spread on the left gold arc.</p></details>
+      <details><summary>Install the Audio Unit or VST3</summary><p>Quit your host. In Finder press ⇧⌘G and paste the folder for your format. Copy the matching plug-in from the DMG. Create the folder if needed.</p>
+      <p>Audio Unit · PXL Parallax.component<code>~/Library/Audio/Plug-Ins/Components/</code></p>
+      <p>VST3 · PXL Parallax.vst3<code>~/Library/Audio/Plug-Ins/VST3/</code></p>
+      <p>Eject the disk image, reopen your host and rescan if needed. Look for Pixel Records on a track with stereo output.</p></details>
+      <details><summary>Play the artwork</summary><p>Drag the outer gold arcs to set Spread and Width. Press and hold the red sun for mono. Switch on Mono Maker and drag the blue planet below the sun to set its 20–500 Hz cutoff.</p><p>In Binaural, drag around the listener to place a source. The left arc splits it into a pair. The right arc sets elevation. Drag down the gold column for room reflections.</p><p><a href="https://github.com/tomislavrupic/PXL-Parallax/blob/main/Guide.md">Read the full guide ↗</a></p></details>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><span>© 2026 Pixel Records · Art by Tomislav Rupic</span><span>Headphone measurements by <a href="https://sound.media.mit.edu/resources/KEMAR.html">Gardner &amp; Martin, MIT</a></span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

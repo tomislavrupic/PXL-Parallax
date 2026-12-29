@@ -1,0 +1,33 @@
+PXL PARALLAX   /   0.3.0
+POSSESSED PLUGINS   01     •     PIXEL RECORDS
+macOS 12 or later  •  Apple Silicon
+
+Choose any of the three formats. You can listen without a DAW.
+
+Standalone
+Copy “PXL Parallax.app” to Applications. Open your copy, drop a mono
+or stereo audio file into the window and press Play. Try Mono In with
+Spread at zero, then trace the gold arc on the left. Use headphones
+for Binaural and start at a comfortable listening level.
+
+Audio Unit and VST3
+Quit your audio host. If updating, back up your previous copy outside
+the plug-in folders. In Finder press Shift-Command-G, paste the path
+for your format and press Return. Create the final folder if needed.
+
+Copy “PXL Parallax.component” to
+~/Library/Audio/Plug-Ins/Components/
+
+Copy “PXL Parallax.vst3” to
+~/Library/Audio/Plug-Ins/VST3/
+
+Eject the disk image. Reopen your host and rescan plug-ins if needed.
+Choose PXL Parallax under Pixel Records. Use a stereo output.
+To uninstall, quit your host and remove the copies you installed.
+
+Demo and guide
+https://tomislavrupic.github.io/PXL-Parallax/
+
+This software is based in part on the work of the Independent JPEG Group.
+KEMAR measurements by Bill Gardner and Keith Martin, MIT Media Laboratory.
+See the Licenses folder for credits and third-party notices.
