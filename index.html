@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>PXL Parallax — Possessed Plugins 001 · Pixel Records</title>
-  <meta name="description" content="Hear one mono loop open into stereo, centre the bass with Mono Maker and move around your headphones. Download PXL Parallax for Apple Silicon Macs.">
+  <meta name="description" content="Hear one mono loop open into stereo, centre the bass with Mono Maker and move around your headphones. Download PXL Parallax for Mac and Windows.">
   <link rel="canonical" href="https://tomislavrupic.github.io/PXL-Parallax/">
   <meta property="og:url" content="https://tomislavrupic.github.io/PXL-Parallax/">
   <meta property="og:type" content="website">
@@ -21,7 +21,7 @@
   <link rel="icon" href="media/icon.png">
   <link rel="preload" href="media/Display.ttf" as="font" type="font/ttf" crossorigin>
   <script>try{if(localStorage.parallaxTheme==='light')document.documentElement.dataset.theme='light'}catch{}</script>
-  <link rel="stylesheet" href="style.css?v=series-003">
+  <link rel="stylesheet" href="style.css?v=win-x64-1">
   <script defer src="player.js?v=0.3.1"></script>
 </head>
 <body id="top">
@@ -52,10 +52,11 @@
         <h1 id="title"><span class="sr">PXL </span>PARALLAX</h1>
         <p class="lead">Turn mono into stereo. Keep the bass centred. Move sound around your head.</p>
         <div class="actions">
-          <a class="button primary" id="download" href="https://github.com/tomislavrupic/PXL-Parallax/releases/download/v0.3.1/PXL-Parallax-0.3.1-Apple-Silicon.dmg"><svg aria-hidden="true"><use href="#down"/></svg>Download for Mac</a>
+          <a class="button primary" id="download" href="https://github.com/tomislavrupic/PXL-Parallax/releases/download/v0.3.1/PXL-Parallax-0.3.1-Apple-Silicon.dmg"><svg aria-hidden="true"><use href="#down"/></svg>Mac</a>
+          <a class="button primary windows" href="https://github.com/tomislavrupic/PXL-Parallax/releases/download/v0.3.1/PXL-Parallax-0.3.1-Windows-x64.zip"><svg aria-hidden="true"><use href="#down"/></svg>Windows x64</a>
           <button type="button" class="button play" id="play" aria-controls="demo"><svg aria-hidden="true"><use href="#start"/></svg><span>Play demo</span></button>
         </div>
-        <p class="spec">Apple Silicon <b>·</b> macOS 12+ <b>·</b> AU / VST3 / Standalone</p>
+        <p class="spec">Standalone + VST3 <b>·</b> Mac (Apple Silicon) + AU <b>·</b> <a href="#install">Windows preview · unsigned</a></p>
       </div>
       <div class="screen" id="watch">
         <div class="film">
@@ -125,11 +126,14 @@
      <h2 id="installTitle">PXL Parallax</h2>
      <p class="explain">For Apple Silicon Macs running macOS 12 or later. One signed, Apple-notarized disk image includes the standalone app, Audio Unit and VST3.</p>
      <a class="button primary" href="https://github.com/tomislavrupic/PXL-Parallax/releases/download/v0.3.1/PXL-Parallax-0.3.1-Apple-Silicon.dmg"><svg aria-hidden="true"><use href="#down"/></svg>Download for Mac</a>
+      <p class="explain">Windows x64 preview · Unsigned standalone app and VST3. Animated artwork requires Direct3D 11.</p>
+      <a class="button primary windows" href="https://github.com/tomislavrupic/PXL-Parallax/releases/download/v0.3.1/PXL-Parallax-0.3.1-Windows-x64.zip"><svg aria-hidden="true"><use href="#down"/></svg>Download for Windows x64</a>
      <p class="spec"><a href="SHA256SUMS.txt">SHA-256</a> <b>·</b> <a href="https://github.com/tomislavrupic/PXL-Parallax/releases/tag/v0.3.1">Release notes ↗</a></p>
     </div>
     <div class="how">
-      <details open><summary>Try it without a DAW</summary><p>Open the DMG and drag <strong>PXL Parallax.app</strong> into Applications. Open your copy, drop in an audio file and press Play. Select Mono In, then raise Spread on the left gold arc.</p></details>
-      <details><summary>Install the Audio Unit or VST3</summary><p>Quit your host. In Finder press ⇧⌘G and paste the folder for your format. Copy the matching plug-in from the DMG. Create the folder if needed.</p>
+      <details open><summary>Install on Windows x64</summary><p>Extract the ZIP first. Open <strong>PXL Parallax.exe</strong> to play standalone. For a DAW, copy the entire <strong>PXL Parallax.vst3</strong> folder into<code>C:\Program Files\Common Files\VST3</code>Reopen your DAW and rescan plug-ins.</p></details>
+      <details open><summary>Mac · Try it without a DAW</summary><p>Open the DMG and drag <strong>PXL Parallax.app</strong> into Applications. Open your copy, drop in an audio file and press Play. Select Mono In, then raise Spread on the left gold arc.</p></details>
+      <details><summary>Mac · Install the Audio Unit or VST3</summary><p>Quit your host. In Finder press ⇧⌘G and paste the folder for your format. Copy the matching plug-in from the DMG. Create the folder if needed.</p>
       <p>Audio Unit · PXL Parallax.component<code>~/Library/Audio/Plug-Ins/Components/</code></p>
       <p>VST3 · PXL Parallax.vst3<code>~/Library/Audio/Plug-Ins/VST3/</code></p>
       <p>Eject the disk image, reopen your host and rescan if needed. Look for Pixel Records on a track with stereo output.</p></details>

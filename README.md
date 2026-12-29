@@ -1,6 +1,6 @@
 # PXL Parallax · Possessed Plugins 001
 
-[Play the headphone demo](https://tomislavrupic.github.io/PXL-Parallax/) · [Compare four renders](https://tomislavrupic.github.io/PXL-Parallax/#compare) · [Download for Mac](https://github.com/tomislavrupic/PXL-Parallax/releases/download/v0.3.1/PXL-Parallax-0.3.1-Apple-Silicon.dmg)
+[Play the headphone demo](https://tomislavrupic.github.io/PXL-Parallax/) · [Compare four renders](https://tomislavrupic.github.io/PXL-Parallax/#compare) · [Windows x64 preview](https://github.com/tomislavrupic/PXL-Parallax/releases/download/v0.3.1/PXL-Parallax-0.3.1-Windows-x64.zip) · [Download for Mac](https://github.com/tomislavrupic/PXL-Parallax/releases/download/v0.3.1/PXL-Parallax-0.3.1-Apple-Silicon.dmg)
 
 [![PXL Parallax 0.3.1](media/Parallax-Thumbnail.png)](https://tomislavrupic.github.io/PXL-Parallax/)
 

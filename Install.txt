@@ -1,5 +1,10 @@
 PXL PARALLAX   /   0.3.1
 POSSESSED PLUGINS   001     •     PIXEL RECORDS
+Windows x64 preview (unsigned)
+Extract the ZIP. Run PXL Parallax.exe or copy the entire PXL Parallax.vst3
+folder to C:\Program Files\Common Files\VST3 and rescan in your DAW.
+Animated artwork uses Direct3D 11.
+
 macOS 12 or later  •  Apple Silicon
 
 Choose any of the three formats. You can listen without a DAW.
