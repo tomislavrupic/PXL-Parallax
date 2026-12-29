@@ -21,7 +21,7 @@
   <link rel="icon" href="media/icon.png">
   <link rel="preload" href="media/Display.ttf" as="font" type="font/ttf" crossorigin>
   <script>try{if(localStorage.parallaxTheme==='light')document.documentElement.dataset.theme='light'}catch{}</script>
-  <link rel="stylesheet" href="style.css?v=0.3.1">
+  <link rel="stylesheet" href="style.css?v=series-003">
   <script defer src="player.js?v=0.3.1"></script>
 </head>
 <body id="top">
@@ -38,7 +38,7 @@
   <symbol id="loop" viewBox="0 0 24 24"><path d="M2 12a6 6 0 0 1 6-6h11l-3-3m3 3-3 3m6 3a6 6 0 0 1-6 6H5l3 3m-3-3 3-3"/></symbol>
 </svg>
 <header class="wrap">
-  <a class="brand" href="#top" aria-label="Pixel Records, back to top"><svg aria-hidden="true"><use href="#brand"/></svg>PIXEL RECORDS</a>
+  <a class="brand" href="https://tomislav-rupic.com/" aria-label="Pixel Records home"><svg aria-hidden="true"><use href="#brand"/></svg>PIXEL RECORDS</a>
   <nav aria-label="Main"><a href="#compare">Compare</a><a href="#motion" class="gh">Artwork</a><a href="#install">Install</a>
    <a class="gh" href="https://github.com/tomislavrupic/PXL-Parallax">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
    <button id="theme" type="button" aria-label="Toggle light mode"><svg aria-hidden="true"><use class="dark-only" href="#sun"/><use class="light-only" href="#moon"/></svg></button>
@@ -48,7 +48,7 @@
   <section class="hero" aria-labelledby="title">
     <div class="wrap stage">
       <div class="intro">
-        <p class="kicker"><span class="series-mark" aria-hidden="true">✷</span> Possessed Plugins <span class="edition">001</span></p>
+        <a class="kicker collection" href="#series"><span class="series-mark" aria-hidden="true">✷</span> Possessed Plugins <span class="edition">001</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></a>
         <h1 id="title"><span class="sr">PXL </span>PARALLAX</h1>
         <p class="lead">Turn mono into stereo. Keep the bass centred. Move sound around your head.</p>
         <div class="actions">
@@ -136,12 +136,19 @@
       <details><summary>Play the artwork</summary><p>Drag the outer gold arcs to set Spread and Width. Press and hold the red sun for mono. Switch on Mono Maker and drag the blue planet below the sun to set its 20–500 Hz cutoff.</p><p>In Binaural, drag around the listener to place a source. The left arc splits it into a pair. The right arc sets elevation. Drag down the gold column for room reflections.</p><p><a href="https://github.com/tomislavrupic/PXL-Parallax/blob/main/Guide.md">Read the full guide ↗</a></p></details>
     </div>
   </section>
-  <a class="wrap next" href="https://tomislavrupic.github.io/PXL-Eclipse/">
-    <span class="kicker">Possessed Plugins <span class="edition">002</span></span>
-    <span class="other">PXL Eclipse <svg aria-hidden="true"><use href="#out"/></svg></span>
-    <span>Play 24 planets. Turn a recording into a pattern.</span>
-  </a>
+  <nav class="wrap series" id="series" aria-label="More Possessed Plugins">
+    <a class="sibling eclipse next" href="https://tomislavrupic.github.io/PXL-Eclipse/">
+      <span class="kicker">Possessed Plugins <span class="edition">002</span></span>
+      <span class="other">PXL Eclipse <svg aria-hidden="true"><use href="#out"/></svg></span>
+      <span>Play 24 planets. Turn a recording into a pattern.</span>
+    </a>
+    <a class="sibling strata" href="https://tomislavrupic.github.io/PXL-Strata-Possessed/">
+      <span class="kicker">Possessed Plugins <span class="edition">003</span></span>
+      <span class="other">PXL Strata <svg aria-hidden="true"><use href="#out"/></svg></span>
+      <span>Shape a mix with two stages of compression and transformer colour.</span>
+    </a>
+  </nav>
 </main>
-<footer class="wrap"><span>© 2026 Pixel Records · Art by Tomislav Rupic</span><span>Headphone measurements by <a href="https://sound.media.mit.edu/resources/KEMAR.html">Gardner &amp; Martin, MIT</a></span><a href="#top">Back to top ↑</a></footer>
+<footer class="wrap"><span>© 2026 Pixel Records · Art by <a href="https://tomislav-rupic.com/">Tomislav Rupic ↗</a></span><span>Headphone measurements by <a href="https://sound.media.mit.edu/resources/KEMAR.html">Gardner &amp; Martin, MIT</a></span><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>
