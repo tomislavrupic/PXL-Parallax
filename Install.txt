@@ -1,5 +1,5 @@
-PXL PARALLAX   /   0.3.0
-POSSESSED PLUGINS   01     •     PIXEL RECORDS
+PXL PARALLAX   /   0.3.1
+POSSESSED PLUGINS   001     •     PIXEL RECORDS
 macOS 12 or later  •  Apple Silicon
 
 Choose any of the three formats. You can listen without a DAW.
@@ -8,7 +8,8 @@ Standalone
 Copy “PXL Parallax.app” to Applications. Open your copy, drop a mono
 or stereo audio file into the window and press Play. Try Mono In with
 Spread at zero, then trace the gold arc on the left. Use headphones
-for Binaural and start at a comfortable listening level.
+for Binaural and start at a comfortable listening level. Click the
+gold star to cycle between Orbit, Nova and Classic visuals.
 
 Audio Unit and VST3
 Quit your audio host. If updating, back up your previous copy outside

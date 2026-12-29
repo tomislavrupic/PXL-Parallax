@@ -4,10 +4,10 @@ const theme=$('#theme'), root=document.documentElement;
 const video=$('#demo'), play=$('#play'), seek=$('#seek'), steps=$('#steps');
 const chapters=[...document.querySelectorAll('[data-cue]')];
 const captions=[
-  'Put on headphones. The demo starts with a single mono signal.',
-  'Spread rises to 72%. Listen for the room opening around the beat.',
-  'Mono Maker sweeps from 60 to 300 Hz. Listen to the kick move towards the centre.',
-  'A single point travels from left to right, rises and opens into a 76° pair.'
+  'Put on headphones. Orbit follows the beat as a single sound plays in the centre.',
+  'Spread rises to 72%. Watch the fountains open as the room widens.',
+  'Nova lights up. Mono Maker centres the kick as the cutoff sweeps from 60 to 300 Hz.',
+  'Follow the beams as the sound moves from left to right, rises and opens into a 76° pair.'
 ];
 function reflectTheme(){
   const light=root.dataset.theme==='light';
@@ -61,6 +61,13 @@ seek.oninput=()=>{
   position(Number(seek.value));
 };
 chapters.forEach(button=>button.onclick=()=>watch(Number(button.dataset.cue)));
+// Give the eye a few beats in Orbit before the Nova switch at frame 227.
+const replayMotion=$('#replayMotion');
+replayMotion.hidden=false;
+replayMotion.onclick=()=>{
+  $('#watch').scrollIntoView({block:'center'});
+  watch(5.67);
+};
 video.controls=false;
 const full=$('#full');
 full.onclick=async()=>{

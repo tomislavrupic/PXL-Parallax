@@ -1,8 +1,12 @@
-# PXL Parallax · 0.3.0
+# PXL Parallax · 0.3.1
 
-For Apple Silicon Macs running macOS 12 or later. Open **PXL Parallax.app**, drop a mono or stereo file and press **Play**. The app accepts up to five minutes and 128 MiB of decoded audio. It starts with the playback level at 50% and never opens a microphone. Use **Mono In** on the app's bottom bar to audition a stereo recording as a mono source. The AU and VST3 support mono to stereo and stereo to stereo.
+For Apple Silicon Macs on macOS 12 and later. Open **PXL Parallax.app**, drop a mono or stereo file and press **Play**. The app accepts up to five minutes and 128 MiB of decoded audio. It starts with the playback level at 50% and never opens a microphone. Use **Mono In** on the app's bottom bar to audition a stereo recording as a mono source. The AU and VST3 support mono to stereo and stereo to stereo.
 
 ## Play the artwork
+
+Click the **gold star** at the top or the **Orbit** button next to the theme switch. Cycle through **Orbit** for the animated painting, **Nova** for stronger movement and brighter crests, and **Classic** for the original meters and trails. The setting is saved in the project and has no effect on audio. Orbit is the default. If Metal is unavailable the panel uses Classic.
+
+On headphones, try a drum loop with a strong kick. Attacks launch separate left and right waves through the six painted arcs. The blue planet tightens as you raise Mono Maker. Room lights the lower rings and opens the fountains. In Binaural, move the source around the listener or open the pair and watch the rays move with it. When audio stops, the painting settles.
 
 Start with **Mono In** and **Stereo**. Trace the left gold arc from the horizon towards the sun. As Spread opens, the red centre pulses with the Mid signal and the gold sun above it lights up with the Side signal. Hold the red centre to check the mono fold. Release it and follow the branches down to the painted console. Six frequency bands on each side drive the light trails. The two blue displays show recent left and right peaks.
 
@@ -36,6 +40,4 @@ The curved arrow resets processing. The app playback level is independent of plu
 
 ## Credits
 
-Original artwork by Tomislav Rupic, Pixel Records. Headphone filtering uses [Bill Gardner and Keith Martin's KEMAR measurements](https://sound.media.mit.edu/resources/KEMAR.html), MIT Media Laboratory, 1994, diffuse-field equalized. See Licenses/Kemar.txt. Room uses the reflection model from PXL Restore V09.
-
-This software is based in part on the work of the Independent JPEG Group.
+Original artwork by Tomislav. The animated painting adapts the Orbit and Chromatic Core effects from his PXL VJ collection. Headphone filtering uses [Bill Gardner and Keith Martin's KEMAR measurements](https://sound.media.mit.edu/resources/KEMAR.html), MIT Media Laboratory, 1994, diffuse-field equalized. See Licenses/Kemar.txt. Room uses the reflection model from PXL Restore V09.
