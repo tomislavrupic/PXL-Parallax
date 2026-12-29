@@ -177,6 +177,6 @@ footer{gap:20px;border-top:1px solid var(--line);color:var(--muted);font-size:13
 
 .actions{flex-wrap:wrap}
 .actions .button{padding-inline:clamp(12px,1.3vw,20px)}
-.windows{background:var(--ice)}
+.windows{background:var(--blue)}
 #install .explain{margin:18px 0 12px}
 @media(max-width:520px){.actions{display:grid;grid-template-columns:1fr 1.4fr}.actions .button{width:100%;padding-inline:6px}.actions .play{grid-column:1/-1}}
